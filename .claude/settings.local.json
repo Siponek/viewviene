@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(deno install:*)",
+      "Bash(deno add:*)",
+      "Bash(deno task:*)",
+      "Bash(move \"c:\\Users\\szink\\Desktop\\programming\\viewviene\\src\\routes\\phase1\" \"c:\\Users\\szink\\Desktop\\programming\\viewviene\\src\\routes\\(phases)\\phase1\")",
+      "Bash(move:*)",
+      "Bash(mv:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

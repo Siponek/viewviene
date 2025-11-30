@@ -1,0 +1,10 @@
+{
+	"recommendations": [
+		"svelte.svelte-vscode"
+	],
+	"unwantedRecommendations": [
+		"octref.vetur",
+		"vue.volar",
+		"vue.vscode-typescript-vue-plugin"
+	]
+}
